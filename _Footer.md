@@ -1,3 +1,8 @@
 This is our final project 2 week long project at Makers
 Worked on by:
-Tom Pickering -- Chris Gilbert -- James de Winton -- Kirill Zabrodin
+Tom Pickering
+
+Chris Gilbert (https://github.com/criszelaya24)
+James de Winton (https://github.com/jamesdew12)
+Kirill Zabrodin (https://github.com/kirillzabrodin)
+Tom Pickering (https://github.com/topickering)
