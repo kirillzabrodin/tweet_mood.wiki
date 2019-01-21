@@ -16,6 +16,11 @@
 * Regular Commits (labelled)
 * 2 people review pull requests and merge conflicts solved by the person who made the pull request
 
+Front - HTML + Javascript + CSS + JQuery
+
 
 # MVP
 * web page with input text box enters text returns emotions in text. 
+* Front - Javascript + HTML + CSS + JQuery + Cypress
+* Back - Python + Django + Unittest/Pytest + Linter + AI API + Coverage
+* Travis & Heroku
