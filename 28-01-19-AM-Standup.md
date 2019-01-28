@@ -5,7 +5,7 @@
 - NCT class for Tom, worries about class and privilege concerning children
 - Chris went to see VICE, worked on CV and pissed around in React
 
-### Aims this week
+### Aims this sprint
 
 - JS and JQuery to convert to SPA - James & Chris
 - Holmes work - Tom
